@@ -5,7 +5,7 @@
 @implementation FlutterSimCountryCodePlugin
 + (void)registerWithRegistrar:(NSObject<FlutterPluginRegistrar>*)registrar {
   FlutterMethodChannel* channel = [FlutterMethodChannel
-      methodChannelWithName:@"flutter_sim_country_code"
+      methodChannelWithName:@"flutter_sim_country_code_plus"
             binaryMessenger:[registrar messenger]];
   FlutterSimCountryCodePlugin* instance = [[FlutterSimCountryCodePlugin alloc] init];
   [registrar addMethodCallDelegate:instance channel:channel];

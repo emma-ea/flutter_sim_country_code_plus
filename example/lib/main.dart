@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'dart:async';
 
 import 'package:flutter/services.dart';
-import 'package:flutter_sim_country_code/flutter_sim_country_code.dart';
+import 'package:flutter_sim_country_code_plus/flutter_sim_country_code_plus.dart';
 
 void main() => runApp(MyApp());
 
@@ -25,7 +25,7 @@ class _MyAppState extends State<MyApp> {
     String? platformVersion;
     // Platform messages may fail, so we use a try/catch PlatformException.
     try {
-      platformVersion = await FlutterSimCountryCode.simCountryCode;
+      platformVersion = await FlutterSimCountryCodePlus.simCountryCode;
     } on PlatformException {
       platformVersion = 'Failed to get sim country code.';
     }

@@ -1,11 +1,11 @@
-name: flutter_sim_country_code
+name: flutter_sim_country_code_plus
 description: Flutter sim country code
-version: 0.1.2
-homepage: https://github.com/derTuca/flutter_sim_country_code
+version: 0.2.0
+homepage: https://github.com/emma-ea/flutter_sim_country_code_plus
 
 environment:
-  sdk: '>=2.12.0 <3.0.0'
-  flutter: ">2.0.0"
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.3.0'
 
 dependencies:
   flutter:
@@ -27,7 +27,7 @@ flutter:
   plugin:
     platforms:
       android: 
-        package: com.example.flutter_sim_country_code
+        package: com.oddlycodes.flutter_sim_country_code_plus
         pluginClass: FlutterSimCountryCodePlugin
       ios:
         pluginClass: FlutterSimCountryCodePlugin

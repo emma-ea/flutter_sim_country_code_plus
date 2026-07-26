@@ -1,9 +1,9 @@
-name: flutter_sim_country_code_example
-description: Demonstrates how to use the flutter_sim_country_code plugin.
+name: flutter_sim_country_code_plus_example
+description: Demonstrates how to use the flutter_sim_country_code_plus plugin.
 publish_to: 'none'
 
 environment:
-  sdk: '>=2.12.0 <3.0.0'
+  sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
   flutter:
@@ -13,10 +13,13 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.2
 
-dev_dependencies:
-
-  flutter_sim_country_code:
+  # The plugin this example demonstrates (local path).
+  flutter_sim_country_code_plus:
     path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
 
 # For information on the generic Dart part of this file, see the
 # following page: https://www.dartlang.org/tools/pub/pubspec
