@@ -5,6 +5,12 @@
 .pub/
 
 .idea/
+*.iml
+
+# Eclipse / Buildship
+.classpath
+.project
+.settings/
 
 build/
 

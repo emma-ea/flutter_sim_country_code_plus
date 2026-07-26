@@ -1,5 +1,8 @@
 ## 0.2.0
 
+First release of the maintained fork, renamed from `flutter_sim_country_code` to
+`flutter_sim_country_code_plus` (API class `FlutterSimCountryCode` → `FlutterSimCountryCodePlus`).
+
 - Removed the legacy v1 embedding (`registerWith`/`Registrar`) so the plugin builds on Flutter 3.44+.
 - Migrated tooling to Flutter 3.44.0 via FVM (`.fvmrc`); Dart 3 SDK constraints.
 - Modernised Android build: AGP 8.7.3, Gradle 8.14, `namespace`, compileSdk 35, minSdk 21, Java 17,

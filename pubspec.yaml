@@ -1,7 +1,15 @@
 name: flutter_sim_country_code_plus
-description: Flutter sim country code
+description: A Flutter plugin that reads the ISO country code from the device SIM card, a more reliable region signal than the system locale. Supports Android and iOS.
 version: 0.2.0
 homepage: https://github.com/emma-ea/flutter_sim_country_code_plus
+repository: https://github.com/emma-ea/flutter_sim_country_code_plus
+issue_tracker: https://github.com/emma-ea/flutter_sim_country_code_plus/issues
+topics:
+  - sim
+  - country-code
+  - locale
+  - telephony
+  - iso
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
